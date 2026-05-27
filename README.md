@@ -1,4 +1,7 @@
-## RANJANI-DATA ANALYST & AI ML ENG👋
+## Data Analyst | AI/ML Enthusiast | Python, SQL, Power BI
+
+Passionate about building data-driven solutions and intelligent AI applications. Interested in Data Analytics, Machine Learning, and real-world business insights.
+
 
 <!--
 **RanjaniVision/Ranjanivision** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
