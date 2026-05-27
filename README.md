@@ -7,6 +7,15 @@
 🚀 Building real-world AI and analytics projects
 📍 Interested in opportunities in Bengaluru
 
+
+### Career Objective
+
+Seeking opportunities as a Data Analyst or AI/ML Engineer to apply my analytical and technical skills in real-world projects and grow professionally.
+
+
+
+
+
 ## Skills
 
 * Python
