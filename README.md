@@ -1,6 +1,33 @@
-## Data Analyst | AI/ML Enthusiast | Python, SQL, Power BI
+## # Hi, I'm Ranjani 👋
 
-Passionate about building data-driven solutions and intelligent AI applications. Interested in Data Analytics, Machine Learning, and real-world business insights.
+### Data Analyst & AI/ML Engineer Fresher
+
+💻 Skilled in Python, SQL, Excel, Power BI
+📊 Passionate about Data Analytics & Machine Learning
+🚀 Building real-world AI and analytics projects
+📍 Interested in opportunities in Bengaluru
+
+## Skills
+
+* Python
+* SQL
+* Power BI
+* Excel
+* Machine Learning
+* Data Visualization
+
+## Projects
+
+* Student Score Prediction
+* Grocery Data Analysis
+* Multi Image Recognition using Deep Learning
+* SQL-Hospital Management, Ecom projects
+
+## Connect with Me
+
+* LinkedIn: www.linkedin.com/in/ranjanics
+* Email: ranjaniganeshancs@gmail.com
+
 
 
 <!--
