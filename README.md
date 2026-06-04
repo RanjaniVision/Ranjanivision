@@ -2,10 +2,10 @@
 
 ### Data Analyst & AI/ML Engineer Fresher
 
-💻 Skilled in Python, SQL, Excel, Power BI
-📊 Passionate about Data Analytics & Machine Learning
-🚀 Building real-world AI and analytics projects
-📍 Interested in opportunities in Bengaluru
+ Skilled in Python, SQL, Excel, Power BI
+ Passionate about Data Analytics, Machine Learning and Ai
+ Building real-world AI and analytics projects
+ Interested in opportunities in Bengaluru
 
 
 ### Career Objective
